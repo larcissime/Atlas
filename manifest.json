@@ -1,0 +1,22 @@
+{
+  "name": "Atlas",
+  "short_name": "Atlas",
+  "description": "Psychological Atlas · Roses of Leary",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14090A",
+  "theme_color": "#14090A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/apple-touch-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
